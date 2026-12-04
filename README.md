@@ -50,6 +50,8 @@
 - Comes set up with the DMG Individual Treasure tables by Challenge Rating on dnd5e
 - Optionally reports the rolls and the resulting currency in a chat message to GMs
 
+![Dropping an actor and seeing the currency it was given](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/pocket-change/img/token-drop.gif)
+
 ## Getting Started
 
 ### See the [documentation](https://www.dfreds-modules.com/free-modules/pocket-change) page for details.
