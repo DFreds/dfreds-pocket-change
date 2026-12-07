@@ -35,6 +35,14 @@
     <b>DFreds Pocket Change</b> is a FoundryVTT module which automatically adds currency to actors when their tokens are dropped on the canvas, using a treasure table you configure.
 </p>
 
+## Overview
+
+Pocket Change gives actors random currency, so your players have something to
+loot. The amount comes from a treasure table that you can edit. On dnd5e, the
+table is already filled in with the Individual Treasure tables by Challenge
+Rating from the Dungeon Master's Guide. On any other system, you fill it in to
+match how that system stores money.
+
 ## Features
 
 - Automatically generates currency when a token is dropped on the canvas
