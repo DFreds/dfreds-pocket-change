@@ -32,20 +32,20 @@
 </p>
 
 <p align="center">
-    <b>DFreds Pocket Change</b> is a FoundryVTT module which automatically adds currency to actors when their tokens are dropped on the canvas, using a treasure table you configure.
+    <b>DFreds Pocket Change</b> is a Foundry VTT module that automatically adds currency to actors when their tokens are dropped on the canvas, using a treasure table you configure.
 </p>
 
 ## Overview
 
 Pocket Change gives actors random currency, so your players have something to
-loot. The amount comes from a treasure table that you can edit. On dnd5e, the
+loot. The amount comes from a treasure table that you can edit. On D&D 5e, the
 table is already filled in with the Individual Treasure tables by Challenge
 Rating from the Dungeon Master's Guide. On any other system, you fill it in to
 match how that system stores money.
 
 ## Features
 
-- Automatically generates currency when a token is dropped on the canvas
+- Generate currency automatically when a token is dropped on the canvas
 - Roll new currency at any time from a button on the actor sheet
 - Configure everything through one menu:
   - The actor value that decides how much treasure is generated, such as the challenge rating
@@ -54,9 +54,9 @@ match how that system stores money.
 - Choose which actors receive currency with required checks and any-of checks,
   so you can require an NPC while accepting several creature types
 - Set a percent chance that no currency is generated at all
-- Works with any game system, with autocomplete for actor values
-- Comes set up with the DMG Individual Treasure tables by Challenge Rating on dnd5e
-- Optionally reports the rolls and the resulting currency in a chat message to GMs
+- Use with any game system, with autocomplete for actor values
+- Start with built-in DMG Individual Treasure tables by Challenge Rating for D&D 5e
+- Optionally report the rolls and resulting currency in a chat message to GMs
 
 ![Dropping an actor and seeing the currency it was given](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/pocket-change/img/token-drop.gif)
 
