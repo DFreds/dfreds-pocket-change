@@ -14,7 +14,7 @@
             "FiltersTab": "Filters",
             "General": "General",
             "AttributePath": {
-                "Name": "Actor Attribute",
+                "Name": "Actor Value",
                 "Hint": "The actor value used to pick a tier. Higher values usually mean more treasure."
             },
             "SelectionFormula": {
@@ -30,9 +30,10 @@
             "DeleteCurrency": "Delete Currency",
             "Tier": "Tier",
             "WhenAttributeIs": "When {attribute} is",
-            "WhenAttributeIsUnset": "When the actor attribute is",
+            "WhenAttributeIsUnset": "When the actor value is",
             "From": "Lowest value",
             "To": "up to",
+            "MaxValue": "Highest value",
             "NoLimit": "No limit",
             "Roll": "Roll",
             "AddTier": "Add Tier",
@@ -41,11 +42,11 @@
             "DeleteRow": "Delete Row",
             "NoTiers": "There are no tiers yet. Add a tier to start generating currency.",
             "MustMatchAll": "Required Checks",
-            "MustMatchAllHint": "An actor must pass every one of these to receive currency. With none, nothing is required.",
+            "MustMatchAllHint": "An actor must pass every check below to receive currency.",
             "MustMatchAny": "Any of These Checks",
-            "MustMatchAnyHint": "An actor must also pass at least one of these. Use this to accept several creature types. With none, nothing extra is required.",
-            "NoRequiredChecks": "There are no required checks. Nothing is required of an actor.",
-            "NoOptionalChecks": "There are no checks here. Nothing extra is required of an actor.",
+            "MustMatchAnyHint": "An actor must also pass at least one check below. Use this to match several creature types.",
+            "NoRequiredChecks": "No required checks. Any actor passes this step.",
+            "NoOptionalChecks": "No checks configured.",
             "FilterPath": "Actor value",
             "FilterPathPlaceholder": "Actor value",
             "FilterOperator": "Comparison",
@@ -90,11 +91,11 @@
             },
             "Enabled": {
                 "Name": "Enabled",
-                "Hint": "If enabled, currency will be generated for tokens dropped in scenes."
+                "Hint": "Generate currency for unlinked tokens dropped onto a scene."
             },
             "ShowChatMessage": {
                 "Name": "Show Chat Message",
-                "Hint": "If enabled, a chat message will be created any time currency is generated."
+                "Hint": "Post a GM-only chat message showing the rolls and resulting currency."
             }
         }
     }

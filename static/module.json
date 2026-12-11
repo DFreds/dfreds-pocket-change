@@ -1,7 +1,7 @@
 {
     "id": "dfreds-pocket-change",
     "title": "DFreds Pocket Change",
-    "description": "Automatically adds money to NPC character sheets when dropped on the canvas based on configurable treasure tables",
+    "description": "A Foundry VTT module that automatically adds currency to actors when their tokens are dropped on the canvas.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,

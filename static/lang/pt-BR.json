@@ -33,6 +33,7 @@
             "WhenAttributeIsUnset": "Quando o atributo do ator for",
             "From": "Valor mínimo",
             "To": "até",
+            "MaxValue": "Valor máximo",
             "NoLimit": "Sem limite",
             "Roll": "Rolagem",
             "AddTier": "Adicionar Nível",
